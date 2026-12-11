@@ -1,0 +1,34 @@
+Package: yt-music-player
+Architecture: amd64
+Version: 0.6.0
+Priority: optional
+Section: utils
+Maintainer: YT Music Player
+Installed-Size: 38137
+Depends: libgtk-3-0 | libgtk-3-0t64, libwebkit2gtk-4.1-0, libpulse0 | libasound2t64 | libasound2
+Filename: ./YT-Music-Player-0.6.0-linux-amd64.deb
+Size: 12396932
+MD5sum: 47b3c255e431998d849dad261d7052a7
+SHA1: aaf413fe8caea5aaecde73c36f5ca504f20909ef
+SHA256: ba6567c889ab155e80b0468f0e16eea17b5c5b5f96a98df3a87c073d1e6cebce
+SHA512: 829898cf6f9bfb98b4c50249b5e45e208773bffbc7adb63ab9ce55da315df8e6948852b3f34314d1f89573e1200c2ff3649d099bf91f8430539c450bae07920f
+Description: A lightweight YouTube Music player
+ YT Music Player is a desktop application.
+
+Package: yt-music-player
+Architecture: arm64
+Version: 0.6.0
+Priority: optional
+Section: utils
+Maintainer: YT Music Player
+Installed-Size: 35261
+Depends: libgtk-3-0 | libgtk-3-0t64, libwebkit2gtk-4.1-0, libpulse0 | libasound2t64 | libasound2
+Filename: ./YT-Music-Player-0.6.0-linux-arm64.deb
+Size: 10568472
+MD5sum: 704e4fc27987685b3d5fcb60e0f81927
+SHA1: 3f2417c3355f5923733c2674a96f5dc61db56c02
+SHA256: 2fd6788134a6f5cea1e054f5ea37dae113e0a8abd5eb3537fbae9b7626070155
+SHA512: 27e16ad3f40564357b9199597a168333f84fd35bfc516af53d3684283af87fad30491bfdf4a6ebaf3b0bc52f5e14c39baa11712cdc9aa74ee451a2c1844eaa07
+Description: A lightweight YouTube Music player
+ YT Music Player is a desktop application.
+
